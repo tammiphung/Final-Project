@@ -1,0 +1,6 @@
+---
+title: "Friedman"
+output: github_document
+---
+
+This file is an optional source for the README. The rendered README.md is included in the repository.

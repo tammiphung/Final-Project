@@ -1,0 +1,11 @@
+Package: Friedman
+Title: Simple Tools for Public Health Data Analysis
+Version: 0.1.0
+Authors@R: person("Package", "Author", role = c("aut", "cre"), email = "your.email@example.com")
+Description: Beginner-friendly tools for calculating public health rates, summarizing
+    health counts and populations, and comparing rates across groups. The package
+    uses base R and includes an S3 summary class with a print method.
+License: CC0
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
